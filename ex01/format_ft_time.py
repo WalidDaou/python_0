@@ -1,0 +1,6 @@
+from datetime import datetime
+
+now = datetime.now()
+seconds = now.timestamp()
+print(f"Second since January 1, 1970: {seconds:,.4f} or {seconds:.2e} in scientific notation")
+print(now.strftime("%b %d %Y"))
