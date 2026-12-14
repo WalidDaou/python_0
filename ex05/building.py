@@ -1,12 +1,12 @@
-import string
 import sys
 
 
 def count_characters(texts: str) -> None:
     """Count character categories in the given text."""
+    punctuation_chars = "!\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~"
     upper = sum(1 for c in texts if c.isupper())
     lower = sum(1 for c in texts if c.islower())
-    punctuation = sum(1 for c in texts if c in string.punctuation)
+    punctuation = sum(1 for c in texts if c in punctuation_chars)
     spaces = sum(1 for c in texts if c.isspace())
     digits = sum(1 for c in texts if c.isdigit())
 
