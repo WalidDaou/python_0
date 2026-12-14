@@ -7,7 +7,8 @@ def main():
     try:
         assert len(sys.argv) == 3, "the arguments are bad"
         text = sys.argv[1]
-        assert not text.isdigit(), "the arguments are bad"
+        assert all(ch.isalnum() or ch == " " for ch in text), \
+            "the arguments are bad"
         try:
             min_len = int(sys.argv[2])
         except ValueError:
