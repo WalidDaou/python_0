@@ -8,7 +8,7 @@ def all_thing_is_obj(object: any) -> int:
 	elif isinstance(object, dict):
 		print(f"Dict : {type(object)}")
 	elif isinstance(object, str):
-		print(f"Str : {type(object)}")
+		print(f"{object} is in the kitchen : {type(object)}")
 	else:
 		print("Type not found")
 	return 42

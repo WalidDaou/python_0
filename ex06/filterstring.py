@@ -3,15 +3,16 @@ from ft_filter import ft_filter
 
 
 def main():
+    """Print the words of a string longer than the given length."""
     try:
-        assert len(sys.argv) == 3, "the arg are bad"
+        assert len(sys.argv) == 3, "the arguments are bad"
         text = sys.argv[1]
-        assert isinstance(text, str), "the arg are bad"
+        assert not text.isdigit(), "the arguments are bad"
         try:
             min_len = int(sys.argv[2])
         except ValueError:
-            raise AssertionError("the arg are bad")
-        words = text.split(" ")
+            raise AssertionError("the arguments are bad")
+        words = [w for w in text.split(" ") if w]
         result = list(ft_filter(lambda word: len(word) > min_len, words))
         print(result)
     except AssertionError as e:
